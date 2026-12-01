@@ -1,0 +1,17 @@
+SAMPLE COMPANY HR LEAVE POLICY
+Fictional sample policy for software demonstration only. It is not a real employer policy.
+
+CASUAL LEAVE
+The demo policy provides up to 8 casual leave days per calendar year. Employees should request casual leave in advance when practical. Requests are subject to manager review and approval. Unused casual leave does not automatically carry forward in this sample policy.
+
+SICK LEAVE
+The demo policy provides up to 6 sick leave days per calendar year. For extended illness, employees should contact HR for guidance. Sick leave requests are subject to review.
+
+ANNUAL LEAVE
+The demo policy provides up to 12 annual leave days per calendar year. Annual leave should be planned in advance and is subject to manager approval and team coverage.
+
+LEAVE REQUEST WORKFLOW
+A leave request should include leave type, start date, end date, and a brief reason. Submitting a request does not mean it is approved. A manager or HR team reviews the request and communicates the decision.
+
+POLICY QUESTIONS
+If a question is not answered by this sample policy, contact HR. The assistant must not invent policy rules, approve leave, or access real employee records.
